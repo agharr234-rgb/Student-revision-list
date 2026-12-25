@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Choose subjects · Student Revision Hub</title>
+  <link rel="stylesheet" href="subjects.css">
+</head>
+<body>
+  <main class="subject-page">
+    <section class="subject-card">
+      <h1>Choose your subjects</h1>
+
+      <form id="subjectsForm" novalidate>
+        <fieldset id="subjectChoices">
+          <legend>Your subjects</legend>
+          <label class="subject-option maths-option"><input type="checkbox" name="subject" value="maths" checked><span><strong>Maths</strong><small>Pearson Edexcel 9MA0</small></span></label>
+          <label class="subject-option economics-option"><input type="checkbox" name="subject" value="economics" checked><span><strong>Economics</strong><small>AQA 7136</small></span></label>
+          <label class="subject-option cs-option"><input type="checkbox" name="subject" value="computer-science" checked><span><strong>Computer Science</strong><small>OCR H446</small></span></label>
+          <label class="subject-option further-option"><input type="checkbox" name="subject" value="further-maths"><span><strong>Further Maths</strong><small>Pearson Edexcel 9FM0</small></span></label>
+          <label class="subject-option physics-option-card"><input type="checkbox" name="subject" value="physics"><span><strong>Physics</strong><small>AQA 7408</small></span></label>
+          <label class="subject-option chemistry-option"><input type="checkbox" name="subject" value="chemistry"><span><strong>Chemistry</strong><small>AQA 7405</small></span></label>
+          <label class="subject-option biology-option"><input type="checkbox" name="subject" value="biology"><span><strong>Biology</strong><small>AQA 7402</small></span></label>
+        </fieldset>
+
+        <fieldset id="physicsOptions" class="physics-options hidden">
+          <legend>Choose your Physics option</legend>
+          <label class="option-choice"><input type="radio" name="physicsOption" value="astrophysics"><span>Astrophysics</span></label>
+          <label class="option-choice"><input type="radio" name="physicsOption" value="medical-physics"><span>Medical physics</span></label>
+          <label class="option-choice"><input type="radio" name="physicsOption" value="engineering-physics"><span>Engineering physics</span></label>
+          <label class="option-choice"><input type="radio" name="physicsOption" value="turning-points"><span>Turning points in physics</span></label>
+          <label class="option-choice"><input type="radio" name="physicsOption" value="electronics"><span>Electronics</span></label>
+        </fieldset>
+
+        <p id="selectionError" class="error" role="alert"></p>
+        <button class="continue-button" type="submit">Continue to my hub</button>
+      </form>
+    </section>
+  </main>
+  <script src="subjects.js"></script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Log in</title>
+  <link rel="stylesheet" href="auth.css">
+</head>
+<body>
+  <main class="auth-page">
+    <section class="auth-card" aria-labelledby="page-title">
+      <a class="back-link" href="index.html">← Back to revision hub</a>
+      <h1 id="page-title">Welcome back</h1>
+
+      <div class="auth-tabs" role="tablist" aria-label="Account options">
+        <button class="auth-tab active" type="button" role="tab" aria-selected="true" data-form="loginForm">Log in</button>
+        <button class="auth-tab" type="button" role="tab" aria-selected="false" data-form="signupForm">Create account</button>
+      </div>
+
+      <div class="account-forms">
+        <form id="loginForm" class="auth-form" novalidate>
+          <div class="form-heading"><h2>Log in</h2></div>
+        <div class="field">
+          <label for="loginUsername">Username</label>
+          <input id="loginUsername" name="username" type="text" autocomplete="username" required>
+          <small class="field-error" data-error-for="loginUsername"></small>
+        </div>
+        <div class="field">
+          <label for="loginPassword">Password</label>
+          <div class="password-wrap">
+            <input id="loginPassword" name="password" type="password" autocomplete="current-password" minlength="8" required>
+            <button class="show-password" type="button" data-password="loginPassword">Show</button>
+          </div>
+          <small class="field-error" data-error-for="loginPassword"></small>
+        </div>
+          <button class="submit-button" type="submit">Log in</button>
+        </form>
+
+        <form id="signupForm" class="auth-form hidden" novalidate>
+          <div class="form-heading"><h2>Create account</h2><p>Save progress under a username.</p></div>
+        <div class="field">
+          <label for="signupUsername">Username</label>
+          <input id="signupUsername" name="username" type="text" autocomplete="username" minlength="3" required>
+          <small class="field-help">At least 3 characters.</small>
+          <small class="field-error" data-error-for="signupUsername"></small>
+        </div>
+        <div class="field">
+          <label for="signupPassword">Password</label>
+          <div class="password-wrap">
+            <input id="signupPassword" name="password" type="password" autocomplete="new-password" minlength="8" required>
+            <button class="show-password" type="button" data-password="signupPassword">Show</button>
+          </div>
+          <small class="field-help">Use at least 8 characters.</small>
+          <small class="field-error" data-error-for="signupPassword"></small>
+        </div>
+        <div class="field">
+          <label for="signupConfirmPassword">Confirm password</label>
+          <input id="signupConfirmPassword" name="confirmPassword" type="password" autocomplete="new-password" minlength="8" required>
+          <small class="field-error" data-error-for="signupConfirmPassword"></small>
+        </div>
+        <button class="submit-button" type="submit">Create account</button>
+        </form>
+      </div>
+
+      <p id="authMessage" class="auth-message" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+  <script src="auth.js"></script>
+</body>
+</html>

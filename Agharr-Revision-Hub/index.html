@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Student Topic List: an A-level revision checklist.">
+  <title>Student Topic List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <h1 id="hubTitle">Student Topic List</h1>
+      <div class="header-actions">
+        <a class="login-link" id="authLink" href="login.html">Log in</a>
+        <a class="login-link hidden" id="subjectsLink" href="subjects.html">Change subjects</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap main-content">
+    <div class="page-layout">
+    <aside class="subject-switcher panel" aria-label="Choose a subject">
+      <div class="switcher-top">
+        <div><h2>Subjects</h2></div>
+        <label for="subjectSelect" class="sr-only">Select subject</label>
+        <select id="subjectSelect"><option value="all">All subjects</option></select>
+      </div>
+      <div class="subject-pills" id="subjectPills"></div>
+    </aside>
+
+    <div class="hub-content">
+    <section class="intro-grid" aria-label="Progress summary">
+      <article class="panel">
+        <h2>Overall progress</h2>
+        <div class="statline"><span id="overallText">0 of 0 topics completed</span><strong id="overallPct">0%</strong></div>
+        <div class="progress" aria-label="Overall progress"><div class="bar" id="overallBar"></div></div>
+        <p class="muted">Your ticks are saved locally in this browser on this device.</p>
+      </article>
+      <article class="panel">
+        <h2>Leaderboard</h2>
+        <p class="muted">Your three most completed subjects.</p>
+        <ol id="leaderboard" class="leaderboard"><li class="muted">No completed topics yet.</li></ol>
+      </article>
+    </section>
+
+    <div class="controls">
+      <label class="sr-only" for="search">Search topics</label>
+      <input id="search" class="search" type="search" placeholder="Search a topic…">
+      <button class="btn" id="resetBtn" type="button">Reset ticks</button>
+    </div>
+
+    <div class="grid" id="subjects"></div>
+    </div>
+    </div>
+  </main>
+
+  <script src="maths-data.js"></script>
+  <script src="further-data.js"></script>
+  <script src="science-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
